@@ -1,13 +1,15 @@
 # Gitignore for LobeHub
 ################################################################
 
+#test
+stripe.txt
+
 # general
 .DS_Store
 .idea
 .vscode
 .history
 .temp
-.env.local
 venv
 temp
 tmp
@@ -54,7 +56,6 @@ test-output
 *.tsbuildinfo
 next-env.d.ts
 .next
-.env
 public/*.js
 public/sitemap.xml
 public/sitemap-index.xml
@@ -71,3 +72,4 @@ public/swe-worker*
 vertex-ai-key.json
 .pnpm-store
 ./packages/lobe-ui
+config.bat
